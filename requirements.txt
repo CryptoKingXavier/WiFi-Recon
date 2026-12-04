@@ -1,0 +1,6 @@
+snoop
+pillow
+colorama
+pyinputplus
+pytesseract
+python-dotenv

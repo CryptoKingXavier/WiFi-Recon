@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.idea/
+
+# Virtual environments
+.venv/
+cache/
+
+# Environment Variables
+# .env
+# .flaskenv
+
+# VSCode-generated files
+.vscode/
+images/
+
+# FlaskNova-generated files
+# artifacts/
+# web/
